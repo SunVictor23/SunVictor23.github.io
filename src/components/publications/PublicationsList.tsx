@@ -50,7 +50,8 @@ export default function PublicationsList({ config, publications, embedded = fals
                 pub.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
                 pub.authors.some(author => author.name.toLowerCase().includes(searchQuery.toLowerCase())) ||
                 pub.journal?.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                pub.conference?.toLowerCase().includes(searchQuery.toLowerCase());
+                pub.conference?.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                pub.venue?.toLowerCase().includes(searchQuery.toLowerCase());
 
             const matchesYear = selectedYear === 'all' || pub.year === selectedYear;
             const matchesType = selectedType === 'all' || pub.type === selectedType;
@@ -201,13 +202,13 @@ export default function PublicationsList({ config, publications, embedded = fals
                         >
                             <div className="flex flex-col md:flex-row gap-6">
                                 {pub.preview && (
-                                    <div className="w-full md:w-48 flex-shrink-0">
-                                        <div className="aspect-video md:aspect-[4/3] relative rounded-lg overflow-hidden bg-neutral-100 dark:bg-neutral-800">
+                                    <div className="w-full md:w-52 flex-shrink-0">
+                                        <div className="aspect-video md:aspect-[4/3] relative rounded-lg overflow-hidden bg-white border border-neutral-200/80 dark:border-neutral-700">
                                             <Image
                                                 src={`/papers/${pub.preview}`}
                                                 alt={pub.title}
                                                 fill
-                                                className="object-cover"
+                                                className="object-contain p-1.5"
                                                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                                             />
                                         </div>
@@ -230,9 +231,22 @@ export default function PublicationsList({ config, publications, embedded = fals
                                             </span>
                                         ))}
                                     </p>
-                                    <p className="text-sm font-medium text-neutral-800 dark:text-neutral-600 mb-3">
-                                        {pub.journal || pub.conference} {pub.year}
-                                    </p>
+                                    <div className="flex flex-wrap items-center gap-2 mb-3">
+                                        <p className="text-sm font-medium text-neutral-800 dark:text-neutral-600">
+                                            {pub.journal || pub.conference}
+                                            {pub.venue
+                                                ? ` (${pub.venue} ${pub.year})`
+                                                : !(pub.journal || pub.conference)?.includes(String(pub.year)) && ` (${pub.year})`}
+                                        </p>
+                                        {pub.badges?.map((badge) => (
+                                            <span
+                                                key={badge}
+                                                className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-accent/15 text-accent-dark dark:text-accent border border-accent/25"
+                                            >
+                                                {badge}
+                                            </span>
+                                        ))}
+                                    </div>
 
                                     {pub.description && (
                                         <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-4 line-clamp-3">
@@ -241,6 +255,16 @@ export default function PublicationsList({ config, publications, embedded = fals
                                     )}
 
                                     <div className="flex flex-wrap gap-2 mt-auto">
+                                        {pub.url && (
+                                            <a
+                                                href={pub.url}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center px-3 py-1 rounded-md text-xs font-medium bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-accent hover:text-white transition-colors"
+                                            >
+                                                {messages.publications.paper}
+                                            </a>
+                                        )}
                                         {pub.doi && (
                                             <a
                                                 href={`https://doi.org/${pub.doi}`}

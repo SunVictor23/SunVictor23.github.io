@@ -1,10 +1,10 @@
 type = "card"
 title = "教学"
-description = "我曾参与授课或助教的课程。"
+description = "我在清华大学担任助教的课程经历。"
 
 [[items]]
-title = "示例课程"
-subtitle = "助教"
-date = "2024"
-content = "课程内容与职责简介。"
-tags = ["本科生", "计算机"]
+title = "人工智能物联网（AIoT）"
+subtitle = "助教 · 清华大学全球创新学院（GIX）"
+date = "2023年秋季"
+content = "担任清华大学全球创新学院（GIX）AIoT 课程助教。"
+tags = ["助教", "GIX", "AIoT"]

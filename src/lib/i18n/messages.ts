@@ -41,6 +41,7 @@ export interface LocaleMessages {
     abstract: string;
     bibtex: string;
     code: string;
+    paper: string;
   };
   footer: {
     lastUpdated: string;
@@ -91,6 +92,7 @@ const en: LocaleMessages = {
     abstract: 'Abstract',
     bibtex: 'BibTeX',
     code: 'Code',
+    paper: 'Paper',
   },
   footer: {
     lastUpdated: 'Last updated',
@@ -141,6 +143,7 @@ const zh: LocaleMessages = {
     abstract: '摘要',
     bibtex: 'BibTeX',
     code: '代码',
+    paper: '论文',
   },
   footer: {
     lastUpdated: '最近更新',

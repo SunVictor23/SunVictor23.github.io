@@ -47,6 +47,7 @@ export interface Publication {
   venue?: string;
   location?: string;
   awards?: string[];
+  badges?: string[];
   featured?: boolean;
   selected?: boolean;
   preview?: string;

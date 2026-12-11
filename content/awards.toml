@@ -1,27 +1,48 @@
 type = "card"
 title = "Awards"
-description = "Honors and awards I have received."
+description = "Honors and awards received at Tsinghua University."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2025"
-content = "Description of the award."
+title = "Second-Class Comprehensive Scholarship"
+subtitle = "Tsinghua University"
+date = "Nov. 2025"
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2024"
-content = "Description of the award."
+title = "Second-Class Comprehensive Scholarship"
+subtitle = "Tsinghua University"
+date = "Nov. 2024"
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2023"
-content = "Description of the award."
+title = "Excellent Undergraduate Graduate"
+subtitle = "Tsinghua University"
+date = "Jun. 2023"
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2022"
-content = "Description of the award."
+title = "Outstanding Undergraduate Graduate"
+subtitle = "Department of Automation, Tsinghua University"
+date = "Jun. 2023"
+
+[[items]]
+title = "Academic Excellence Award"
+subtitle = "Tsinghua University"
+date = "Nov. 2022"
+
+[[items]]
+title = "Academic Excellence Award"
+subtitle = "Tsinghua University"
+date = "Nov. 2021"
+
+[[items]]
+title = "Academic Excellence Award"
+subtitle = "Tsinghua University"
+date = "Nov. 2020"
+
+[[items]]
+title = "Academic Progress Award"
+subtitle = "Tsinghua University"
+date = "Nov. 2020"
+
+[[items]]
+title = "Third Prize, 38th \"Challenge Cup\" Competition"
+subtitle = "Tsinghua University"
+date = "Nov. 2019"

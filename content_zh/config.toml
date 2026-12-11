@@ -1,18 +1,18 @@
 [site]
-title = "刘嘉乐"
-description = "某某大学博士生个人主页。"
-last_updated = "2025年11月18日"
+title = "孙熙凯 (Xikai Sun)"
+description = "清华大学自动化系博士生个人主页，研究方向聚焦于 AI for Network 与具身交互。"
+last_updated = "2026年12月11日"
 
 [author]
-name = "刘嘉乐"
+name = "孙熙凯"
 title = "博士生"
-institution = "某某大学"
+institution = "清华大学自动化系"
 
 [social]
-location = "城市，国家"
+location = "中国，北京"
 location_details = [
-  "理科楼 123 室，",
-  "大学路，城市，国家"
+  "清华大学自动化系，",
+  "中国北京市海淀区"
 ]
 
 [[navigation]]
@@ -34,19 +34,20 @@ target = "teaching"
 href = "/teaching"
 
 [[navigation]]
-title = "奖项"
-type = "page"
-target = "awards"
-href = "/awards"
-
-[[navigation]]
-title = "服务"
-type = "page"
-target = "services"
-href = "/services"
-
-[[navigation]]
 title = "简历"
 type = "page"
 target = "cv"
 href = "/cv"
+
+# 需要展示奖项或学术服务页面时，取消下方注释并编辑对应文件即可
+# [[navigation]]
+# title = "奖项"
+# type = "page"
+# target = "awards"
+# href = "/awards"
+#
+# [[navigation]]
+# title = "服务"
+# type = "page"
+# target = "services"
+# href = "/services"

@@ -1,10 +1,10 @@
 type = "card"
 title = "Teaching"
-description = "Courses I have taught or assisted with."
+description = "Courses I have assisted with at Tsinghua University."
 
 [[items]]
-title = "Example Course"
-subtitle = "Teaching Assistant"
-date = "2024"
-content = "Description of the course and responsibilities. Content of this course can be found [here](https://example.com)."
-tags = ["Undergraduate", "CS"]
+title = "AIoT (Artificial Intelligence of Things)"
+subtitle = "Teaching Assistant · Global Innovation Exchange (GIX), Tsinghua University"
+date = "Autumn 2023"
+content = "Served as Teaching Assistant for the AIoT course at the Global Innovation Exchange (GIX), Tsinghua University."
+tags = ["Teaching Assistant", "GIX", "AIoT"]

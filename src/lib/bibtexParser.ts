@@ -62,6 +62,7 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
 
     // Parse preview field (remove braces if present)
     const preview = tags.preview?.replace(/[{}]/g, '');
+    const badges = tags.badges?.split(',').map((b: string) => b.trim()).filter(Boolean);
     const title = parseBibTeXInline(tags.title || 'Untitled');
 
     // Create publication object
@@ -81,6 +82,7 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       // Optional fields
       journal: cleanBibTeXString(tags.journal),
       conference: cleanBibTeXString(tags.booktitle),
+      venue: cleanBibTeXString(tags.venue) || undefined,
       volume: tags.volume,
       issue: tags.number,
       pages: tags.pages,
@@ -91,9 +93,10 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       description: cleanBibTeXString(tags.description || tags.note),
       selected,
       preview,
+      badges: badges && badges.length > 0 ? badges : undefined,
 
       // Store original BibTeX (excluding custom fields)
-      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code']),
+      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code', 'badges', 'venue']),
     };
 
     // Clean up undefined fields

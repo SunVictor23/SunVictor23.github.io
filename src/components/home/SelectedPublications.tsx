@@ -57,13 +57,50 @@ export default function SelectedPublications({ publications, title, enableOnePag
                                 </span>
                             ))}
                         </p>
-                        <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-2">
-                            {pub.journal || pub.conference}
-                        </p>
+                        <div className="flex flex-wrap items-center gap-2 mb-2">
+                            <p className="text-sm text-neutral-600 dark:text-neutral-500">
+                                {pub.journal || pub.conference}
+                                {pub.venue
+                                    ? ` (${pub.venue} ${pub.year})`
+                                    : !(pub.journal || pub.conference)?.includes(String(pub.year)) && ` (${pub.year})`}
+                            </p>
+                            {pub.badges?.map((badge) => (
+                                <span
+                                    key={badge}
+                                    className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-accent/15 text-accent-dark dark:text-accent border border-accent/25"
+                                >
+                                    {badge}
+                                </span>
+                            ))}
+                        </div>
                         {pub.description && (
-                            <p className="text-sm text-neutral-500 dark:text-neutral-500 line-clamp-2">
+                            <p className="text-sm text-neutral-500 dark:text-neutral-500 line-clamp-2 mb-2">
                                 {pub.description}
                             </p>
+                        )}
+                        {(pub.url || pub.code) && (
+                            <div className="flex flex-wrap gap-2 mt-2">
+                                {pub.url && (
+                                    <a
+                                        href={pub.url}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-medium bg-white dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200 dark:border-neutral-700 hover:bg-accent hover:text-white hover:border-accent transition-colors"
+                                    >
+                                        {messages.publications.paper}
+                                    </a>
+                                )}
+                                {pub.code && (
+                                    <a
+                                        href={pub.code}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-medium bg-white dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border border-neutral-200 dark:border-neutral-700 hover:bg-accent hover:text-white hover:border-accent transition-colors"
+                                    >
+                                        {messages.publications.code}
+                                    </a>
+                                )}
+                            </div>
                         )}
                     </motion.div>
                 ))}

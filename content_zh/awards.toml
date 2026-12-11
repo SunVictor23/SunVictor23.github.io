@@ -1,27 +1,48 @@
 type = "card"
 title = "奖项"
-description = "我获得的荣誉与奖项。"
+description = "在清华大学期间获得的荣誉与奖项。"
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2025"
-content = "奖项说明。"
+title = "清华大学综合二等奖学金"
+subtitle = "清华大学"
+date = "2025年11月"
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2024"
-content = "奖项说明。"
+title = "清华大学综合二等奖学金"
+subtitle = "清华大学"
+date = "2024年11月"
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2023"
-content = "奖项说明。"
+title = "清华大学优良本科毕业生"
+subtitle = "清华大学"
+date = "2023年6月"
 
 [[items]]
-title = "示例奖项"
-subtitle = "颁发机构"
-date = "2022"
-content = "奖项说明。"
+title = "清华大学自动化系优秀本科毕业生"
+subtitle = "清华大学自动化系"
+date = "2023年6月"
+
+[[items]]
+title = "清华大学学业优秀奖"
+subtitle = "清华大学"
+date = "2022年11月"
+
+[[items]]
+title = "清华大学学业优秀奖"
+subtitle = "清华大学"
+date = "2021年11月"
+
+[[items]]
+title = "清华大学学业优秀奖"
+subtitle = "清华大学"
+date = "2020年11月"
+
+[[items]]
+title = "清华大学学习进步奖"
+subtitle = "清华大学"
+date = "2020年11月"
+
+[[items]]
+title = "清华大学第38届挑战杯校级三等奖"
+subtitle = "清华大学"
+date = "2019年11月"
