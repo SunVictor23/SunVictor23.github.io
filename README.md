@@ -24,7 +24,7 @@ My research focuses on **AI for Network** and **Embodied Interaction**. I am ded
 ## Selected Publications
 
 - **MCPGuard: Finding Conformance Gaps in MCP SDKs via Dual-Track Analysis and Dynamic Adjudication**  
-  **Xikai Sun**†, Kebin Liu†, Fan Dang, Yawen Zheng, Zihao Yang, Yunhao Liu  
+  **Xikai Sun**, Kebin Liu†, Fan Dang†, Yawen Zheng, Zihao Yang, Yunhao Liu  
   *IEEE Conference on Computer Communications (INFOCOM 2027)* `[CCF A]`
 
 - **Hinge: An Environment-Varying Adaptive Physical-Layer Key Generation Scheme**  
