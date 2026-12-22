@@ -9,13 +9,13 @@
 
 ## About Me
 
-I am a PhD candidate at the [Department of Automation](https://www.au.tsinghua.edu.cn/), [Tsinghua University](https://www.tsinghua.edu.cn/) (Sep. 2023 – Present), supervised by CAS Academician [Yunhao Liu](https://tns.thss.tsinghua.edu.cn/~yunhao/). I received my bachelor's degree from the Department of Automation, Tsinghua University (Aug. 2018 – Jun. 2023). Since Sep. 2025, I have also been interning at the **JD Logistics X Technology Department**, conducting research on industrial embodied manipulation for logistics scenarios.
+I am a PhD candidate at the [Department of Automation](https://www.au.tsinghua.edu.cn/), [Tsinghua University](https://www.tsinghua.edu.cn/) (Sep. 2023 – Present), supervised by CAS Academician [Yunhao Liu](https://tns.thss.tsinghua.edu.cn/~yunhao/), and I also work closely with Prof. [Fan Dang](https://dang.fan/) and Prof. [Kebin Liu](https://people.gix.tsinghua.edu.cn/kebin/). I received my bachelor's degree from the Department of Automation, Tsinghua University (Aug. 2018 – Jun. 2023). Since Sep. 2025, I have also been interning at the **JD Logistics X Technology Department**, conducting research on industrial embodied manipulation for logistics scenarios.
 
 My research focuses on **AI for Network** and **Embodied Interaction**. I am dedicated to integrating Internet of Things (IoT) technologies into embodied intelligence systems to advance [Embodied Intelligence of Things (EIoT)](https://www.sciopen.com/article/10.26599/TST.2025.9010127).
 
 ## 个人简介
 
-我目前是[清华大学](https://www.tsinghua.edu.cn/)[自动化系](https://www.au.tsinghua.edu.cn/)在读博士生（2023 年 9 月 – 至今），师从中国科学院院士[刘云浩教授](https://tns.thss.tsinghua.edu.cn/~yunhao/)；本科毕业于清华大学自动化系（2018 年 8 月 – 2023 年 6 月）。自 2025 年 9 月起至今，我同时在**京东物流 X 科技部**实习，面向物流场景开展工业具身操作研究。
+我目前是[清华大学](https://www.tsinghua.edu.cn/)[自动化系](https://www.au.tsinghua.edu.cn/)在读博士生（2023 年 9 月 – 至今），师从中国科学院院士[刘云浩教授](https://tns.thss.tsinghua.edu.cn/~yunhao/)，同时也与[党凡教授](https://dang.fan/)和[刘克彬教授](https://people.gix.tsinghua.edu.cn/kebin/)开展合作；本科毕业于清华大学自动化系（2018 年 8 月 – 2023 年 6 月）。自 2025 年 9 月起至今，我同时在**京东物流 X 科技部**实习，面向物流场景开展工业具身操作研究。
 
 我的研究方向聚焦于 **AI for Network** 与 **具身交互**，致力于将物联网技术融入具身智能系统，推动[具身物联网（Embodied Intelligence of Things, EIoT）](https://www.sciopen.com/article/10.26599/TST.2025.9010127)的研究与发展。
 
